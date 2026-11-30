@@ -60,9 +60,9 @@ The following items are for your information only and there is no need to read t
 
 - [Video: Other Revenue Sources](https://youtu.be/IE1ozcrTkuY)
 
-***Debt Management***
-
 ***Revenue Forecasting and Estimation***
+
+***Debt Management***
 
 ***Fiscal Policy and Macroeconomic Development***
 
